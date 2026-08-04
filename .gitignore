@@ -1,2 +1,10 @@
 *.txt
 .vscode/
+
+*.pdf
+./Considerações/*.pdf
+./Considerações/*.png
+
+
+*.ttf
+Considerações/comofunciona.png
