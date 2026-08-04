@@ -15,3 +15,9 @@ Depois, acesse `http://localhost:8000`.
 
 Os conteúdos ainda não confirmados estão marcados com `SUBSTITUIR POR ...` para
 facilitar a revisão antes da publicação.
+
+## Avaliações do Google
+
+A seção de avaliações está preenchida manualmente com relatos públicos enviados
+pela Daniela. Caso a integração automática seja retomada no futuro, use uma API
+server-side para não expor chaves no navegador.

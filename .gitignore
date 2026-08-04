@@ -1,6 +1,7 @@
 *.txt
 .vscode/
 
+Considerações/
 *.pdf
 ./Considerações/*.pdf
 ./Considerações/*.png
